@@ -1,0 +1,6 @@
+prompt,mean_iou
+box_tight,0.8961144178461217
+box_5pct_plus_positive_negative,0.8803108438241057
+box_5pct_plus_positive,0.8738671803548376
+box_5pct,0.8597844526938061
+positive_point,0.5048994893654113
