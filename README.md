@@ -249,7 +249,7 @@ python evaluation.py
 ---
 
 ## Team contributions
+- **Matsya:** evaluation metrics (IoU, Dice) and condition-bucketing scripts (`evaluation.py`): contrast, texture, size, occlusion and quality measures; significance testing and crossover analysis; runtime benchmark (`runtime.py`).
 - **Samuel Apoya:** dataset setup and dev/test split; GrabCut and Watershed implementation, tuning and test predictions.
 - **Harrison:** SAM pipeline (`SAM.ipynb`), test-set masks and SAM IoU.
 - **Ryan:** synthetic degradation robustness experiments and failure-case analysis (`Image_Analysis.ipynb`).
-- **Matsya:** evaluation metrics (IoU, Dice) and condition-bucketing scripts (`evaluation.py`): contrast, texture, size, occlusion and quality measures; significance testing and crossover analysis; runtime benchmark (`runtime.py`).
